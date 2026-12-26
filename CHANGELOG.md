@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.2.1](https://github.com/chrismeller/lumexui-motion/compare/v0.2.0...v0.2.1) (2026-12-26)
+
+
+### Dependency Updates
+
+* update amannn/action-semantic-pull-request action to v6.1.4 ([#27](https://github.com/chrismeller/lumexui-motion/issues/27)) ([2cff82e](https://github.com/chrismeller/lumexui-motion/commit/2cff82e1d0649e5e5b4a2fadfeba1ec428cbbd6a))
+* update dependency vitest to v5.1.2 ([#28](https://github.com/chrismeller/lumexui-motion/issues/28)) ([4319f9a](https://github.com/chrismeller/lumexui-motion/commit/4319f9ac94e6d4e00e613216f0c732051078b621))
+* update googleapis/release-please-action action to v5.0.4 ([#34](https://github.com/chrismeller/lumexui-motion/issues/34)) ([f963b33](https://github.com/chrismeller/lumexui-motion/commit/f963b336710a989cae9531f4436fe30b15ee1bab))
+* update jdx/mise-action digest to c722c74 ([#31](https://github.com/chrismeller/lumexui-motion/issues/31)) ([1a06cbb](https://github.com/chrismeller/lumexui-motion/commit/1a06cbb4380ec197ebb4df90c67034aa7ef40f3e))
+* update node.js to v26.15.1 ([#30](https://github.com/chrismeller/lumexui-motion/issues/30)) ([413a769](https://github.com/chrismeller/lumexui-motion/commit/413a76925d9f7d49c59e42063d37bf7dd425ae71))
+* update rollup ([#29](https://github.com/chrismeller/lumexui-motion/issues/29)) ([e89acd0](https://github.com/chrismeller/lumexui-motion/commit/e89acd00d533306549294c00581e1c4e985cde1f))
+
 ## [0.2.0](https://github.com/chrismeller/lumexui-motion/compare/v0.1.1...v0.2.0) (2026-11-23)
 
 
