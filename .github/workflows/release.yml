@@ -89,8 +89,18 @@ jobs:
       - name: Check the package contents
         run: scripts/check-package.sh nupkgs/LumexUI.Motion.*.nupkg
 
+      # --skip-duplicate on both pushes, so re-running this job after one push failed doesn't stop at the feed that
+      # already has the version.
       - name: Push to GitHub Packages
         run: >-
           dotnet nuget push "nupkgs/*.nupkg"
           --source "https://nuget.pkg.github.com/${{ github.repository_owner }}/index.json"
           --api-key "${{ secrets.GITHUB_TOKEN }}"
+          --skip-duplicate
+
+      - name: Push to MooGet
+        run: >-
+          dotnet nuget push "nupkgs/*.nupkg"
+          --source "https://mooget.dev/lumexui/lumexui/v3/index.json"
+          --api-key "${{ secrets.MOOGET_PUBLISH_TOKEN }}"
+          --skip-duplicate
