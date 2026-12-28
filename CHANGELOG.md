@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.2.1](https://github.com/chrismeller/lumexui-motion/compare/v0.2.0...v0.2.1) (2026-12-28)
+
+
+### Dependency Updates
+
+* update amannn/action-semantic-pull-request action to v6.1.4 ([#27](https://github.com/chrismeller/lumexui-motion/issues/27)) ([2cff82e](https://github.com/chrismeller/lumexui-motion/commit/2cff82e1d0649e5e5b4a2fadfeba1ec428cbbd6a))
+* update amannn/action-semantic-pull-request action to v6.1.5 ([#40](https://github.com/chrismeller/lumexui-motion/issues/40)) ([3a4aaf7](https://github.com/chrismeller/lumexui-motion/commit/3a4aaf7bf5294bdd8496c53b48f79bdab62dd5c7))
+* update dependency dotnet-sdk to v10.0.405 ([#42](https://github.com/chrismeller/lumexui-motion/issues/42)) ([8d7e2a5](https://github.com/chrismeller/lumexui-motion/commit/8d7e2a5df5978f25818e882b2342238781335181))
+* update dependency microsoft.aspnetcore.components.web to 10.0.16 ([#43](https://github.com/chrismeller/lumexui-motion/issues/43)) ([93d6bc1](https://github.com/chrismeller/lumexui-motion/commit/93d6bc1a3a5dff2ed5ea2b4e643d9f2a228475b1))
+* update dependency vitest to v5.1.2 ([#28](https://github.com/chrismeller/lumexui-motion/issues/28)) ([4319f9a](https://github.com/chrismeller/lumexui-motion/commit/4319f9ac94e6d4e00e613216f0c732051078b621))
+* update googleapis/release-please-action action to v5.0.4 ([#34](https://github.com/chrismeller/lumexui-motion/issues/34)) ([f963b33](https://github.com/chrismeller/lumexui-motion/commit/f963b336710a989cae9531f4436fe30b15ee1bab))
+* update jdx/mise-action digest to a5ec3d5 ([#39](https://github.com/chrismeller/lumexui-motion/issues/39)) ([dff0c14](https://github.com/chrismeller/lumexui-motion/commit/dff0c146ea01f498f567b31159120d847bd23c0c))
+* update jdx/mise-action digest to c722c74 ([#31](https://github.com/chrismeller/lumexui-motion/issues/31)) ([1a06cbb](https://github.com/chrismeller/lumexui-motion/commit/1a06cbb4380ec197ebb4df90c67034aa7ef40f3e))
+* update node.js to v26.15.1 ([#30](https://github.com/chrismeller/lumexui-motion/issues/30)) ([413a769](https://github.com/chrismeller/lumexui-motion/commit/413a76925d9f7d49c59e42063d37bf7dd425ae71))
+* update rollup ([#29](https://github.com/chrismeller/lumexui-motion/issues/29)) ([e89acd0](https://github.com/chrismeller/lumexui-motion/commit/e89acd00d533306549294c00581e1c4e985cde1f))
+
 ## [0.2.0](https://github.com/chrismeller/lumexui-motion/compare/v0.1.1...v0.2.0) (2026-11-23)
 
 
