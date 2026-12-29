@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.2](https://github.com/chrismeller/lumexui-motion/compare/v0.2.1...v0.2.2) (2026-12-29)
+
+
+### Dependency Updates
+
+* update dependency xunit.v3 to 4.0.4 ([#44](https://github.com/chrismeller/lumexui-motion/issues/44)) ([2fac3d3](https://github.com/chrismeller/lumexui-motion/commit/2fac3d37f88eb396e5ce088550edc7f9086f4697))
+* update pnpm to v10.34.10 ([#45](https://github.com/chrismeller/lumexui-motion/issues/45)) ([d577c66](https://github.com/chrismeller/lumexui-motion/commit/d577c6611de8f7ac74bb67cac30aa90e2d88630b))
+
 ## [0.2.1](https://github.com/chrismeller/lumexui-motion/compare/v0.2.0...v0.2.1) (2026-12-28)
 
 
